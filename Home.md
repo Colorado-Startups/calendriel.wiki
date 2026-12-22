@@ -28,3 +28,13 @@ Calendriel is an open-source AI agent project from Colorado Startups. It reads p
 | Wiki mirror | The workflow publishes `docs/wiki/`. Issue #40 tracks stale-snapshot publication risk. |
 
 Board status, a rewritten description or a merged PR does not by itself establish full acceptance or live delivery. Keep private downstream account and commercial requirements outside this public repository.
+
+## Canonical Character Art (Brand Decision 141)
+
+| Asset | Canonical Source |
+| --- | --- |
+| Portrait (`512x512` Web) | ![Calendriel](https://coloradostartups.org/art/avatars/calendriel.png) ([`coloradostartups.org/art/avatars/calendriel.png`](https://coloradostartups.org/art/avatars/calendriel.png)) |
+| Master (`1024x1024` PNG) | [`character-kit/avatars/calendriel-1024.png`](https://github.com/Colorado-Startups/character-kit/blob/main/avatars/calendriel-1024.png) |
+| Wide Brand Card (`1280x640`) | [`brand/dist/social/calendriel.jpg`](https://github.com/Colorado-Startups/brand/blob/main/dist/social/calendriel.jpg) |
+
+**Sync rule:** `Colorado-Startups/brand` owns wide cards, keeper stills, and Rive scenes; `Colorado-Startups/character-kit` owns `512`/`1024` gold-octagon avatars and SHA-256 `avatars/manifest.json`. Replaced generic shield icons in `assets/icon-256.png` and `assets/icon-48.png` with the canonical Calendriel gold-octagon avatar (`calendriel#47`).
